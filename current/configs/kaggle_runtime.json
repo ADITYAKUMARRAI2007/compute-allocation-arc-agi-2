@@ -1,0 +1,7 @@
+{
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:320043e14c68293f1c946585b9257123385205a58af4b94b17d31868cae4e868",
+  "verified_cpu_python": "3.11.13",
+  "wheel_source": "adityakumarrai0401/arc-qwen-runtime-0191-cp311-build",
+  "nvarc_model": "sorokin/qwen3_4b_grids15_sft139/Transformers/bfloat16/1",
+  "qwen_dataset": "saltb0x/qwen3-8-27b-fp8"
+}
