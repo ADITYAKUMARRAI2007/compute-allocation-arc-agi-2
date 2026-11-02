@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Where Should the Compute Go? Test-Time Training vs. Long Reasoning on ARC-AGI-2 under a Fixed Budget"
+authors:
+  - family-names: Rai
+    given-names: Aditya Kumar
+type: report
+date-released: 2026-11-03
+license: Apache-2.0
+repository-code: "https://github.com/ADITYAKUMARRAI2007/compute-allocation-arc-agi-2"
+keywords: [ARC-AGI-2, test-time training, reasoning models, test-time compute, Qwen]
