@@ -5,6 +5,12 @@
 
 **Aditya Kumar Rai**
 
+<a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2"><img src="https://img.shields.io/badge/Kaggle-ARC_Prize_2026-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
+<img src="https://img.shields.io/badge/Score-33.19-7B2FF7?style=for-the-badge">
+<img src="https://img.shields.io/badge/Hardware-4×L4_·_12h_·_offline-555?style=for-the-badge">
+<img src="https://img.shields.io/badge/Tests-98_passing-2EA043?style=for-the-badge">
+<img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge">
+
 [📄 Technical report](docs/REPORT.md) · [💻 Code](current/) · [📓 Reproducible notebook](notebook_lb_33.19.ipynb) · [📚 Citation](#citation)
 
 </div>
